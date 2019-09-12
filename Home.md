@@ -1,16 +1,16 @@
-Welcome to the TierRankingWebsite wiki!
+# Welcome to the TierRankingWebsite wiki!
 
-Assignment
- Frontend:
-    HTML - [name(s) here] James
-    CSS - [name(s) here] James
+## Role Assignment
+ ### Frontend:
+    HTML -  James
+    CSS  -  James
     JAVASCRIPT / JQUERY / AJAX - Adrian 
- Backend:
+ ### Backend:
     NodeJS - Ricardo
-    MySQL or MangoDB - Ricardo + James
+    MySQL or MangoDB - Ricardo + 1 more
 
-Breakdown
- Frontend Content:
+## Breakdown
+ ### Frontend Content:
      HTML -  skeleton structure for the website
      CSS - beautify the skeleton structure
          1. Login Page
@@ -18,14 +18,14 @@ Breakdown
          3. Dashboard Page
          4. Setting Page
 
- JAVASCRIPT / JQUERY / AJAX - functionality of a website 
+ ### JAVASCRIPT / JQUERY / AJAX - functionality of a website 
         1. Manipulate HTML elements/nodes
             a. Animation
             b. Lazy loading (more info)
         2. GET / POST DATA w/ AJAX
            a. Get and send data to or from server
-Backend
-    NodeJS - API
+## Backend
+    ### NodeJS - API
      1. Handles request from users
           a. Read and sends data from and to database
           b. Route endpoint page base on user request
@@ -33,14 +33,14 @@ Backend
           a. Scrape data from websites
      3. Hashing user password to store in database
 
- MySQL - database
+ ### MySQL - database
      1. Handles CRUD (Create, Read, Update, Delete)
      2. Databases
           a. Users table
           b. User Profiles table
           c. Junk Data table
 
-Features
+## Features
     1.User Accounts
     2.Share with friends
     3.Categories
