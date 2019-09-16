@@ -8,6 +8,6 @@
 ## Initial Features
 * [User Accounts](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/User-Accounts)
 * [User Lists](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/User-Lists)
-* [Categories] ()
-* [] ()
-* [] ()
+* [Categories](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Categories)
+* [Share With Friednds] ()
+* [Like/Dislike]()
