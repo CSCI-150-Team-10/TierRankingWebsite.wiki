@@ -3,7 +3,7 @@
 * [About](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/About-The-Site)
 
 ## Meet the team
-* [Meet the team]()
+* [Meet the team](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Meet-The-Team)
 
 ## Initial Features
 * [User Accounts](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/User-Accounts)
