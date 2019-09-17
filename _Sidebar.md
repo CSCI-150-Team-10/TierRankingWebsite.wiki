@@ -1,5 +1,5 @@
 # TierRank
-* [home](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki)
+* [Home](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki)
 * [About](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/About-The-Site)
 
 ## Meet the team
