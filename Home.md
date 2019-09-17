@@ -8,7 +8,7 @@
  ### Backend:
     NodeJS - Ricardo
     MySQL or MangoDB - Ricardo + 1 more
- ###Tester:
+ ### Tester:
     Quality Control - Jose
 ## Breakdown
  ### Frontend Content:
