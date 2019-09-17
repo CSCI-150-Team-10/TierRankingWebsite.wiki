@@ -7,7 +7,7 @@
     JAVASCRIPT / JQUERY / AJAX - Adrian 
  ### Backend:
     NodeJS - Ricardo
-    MongoDB - Ricardo + 1 more
+    MongoDB - Ricardo and Jose
  ### Tester:
     Quality Control - Jose
 ## Breakdown
