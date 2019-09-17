@@ -1,6 +1,6 @@
 # Welcome to the TierRankingWebsite wiki!
 
-## Role Assignment
+## Role Assignment:
  ### Frontend:
     HTML -  James
     CSS  -  James
@@ -8,7 +8,8 @@
  ### Backend:
     NodeJS - Ricardo
     MySQL or MangoDB - Ricardo + 1 more
-
+ ###Tester:
+    Quality Control - Jose
 ## Breakdown
  ### Frontend Content:
      HTML -  skeleton structure for the website
@@ -46,10 +47,3 @@
     3.Categories
     4.Users Create Lists
     5.Voting Features
-
-
-
-
-
-
-
