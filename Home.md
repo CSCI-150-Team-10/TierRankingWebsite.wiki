@@ -25,8 +25,8 @@
             b. Lazy loading (more info)
         2. GET / POST DATA w/ AJAX
            a. Get and send data to or from server
-## Backend
-    ### NodeJS - API
+## Backend:
+ ### NodeJS - API
      1. Handles request from users
           a. Read and sends data from and to database
           b. Route endpoint page base on user request
