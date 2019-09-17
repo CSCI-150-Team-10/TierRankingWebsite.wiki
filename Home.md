@@ -7,7 +7,7 @@
     JAVASCRIPT / JQUERY / AJAX - Adrian 
  ### Backend:
     NodeJS - Ricardo
-    MySQL or MongoDB - Ricardo + 1 more
+    MongoDB - Ricardo + 1 more
  ### Tester:
     Quality Control - Jose
 ## Breakdown
@@ -34,7 +34,7 @@
           a. Scrape data from websites
      3. Hashing user password to store in database
 
- ### MySQL/MongoDB - database
+ ### MongoDB - database
      1. Handles CRUD (Create, Read, Update, Delete)
      2. Databases
           a. Users table
