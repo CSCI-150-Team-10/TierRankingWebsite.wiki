@@ -1,5 +1,5 @@
 # Welcome to the TierRankingWebsite wiki!
-
+## The goal of the website is to provide a user based ranking of various products.
 ## Role Assignment:
  ### Frontend:
     HTML -  James
