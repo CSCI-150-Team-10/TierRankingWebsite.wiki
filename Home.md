@@ -1,5 +1,5 @@
 # Welcome to the TierRankingWebsite wiki!
-## The goal of the website is to provide a user based ranking on various products.
+*The goal of the website is to provide a user based ranking on various products.*
 ## Role Assignment:
  ### Frontend:
     HTML -  James
@@ -24,7 +24,7 @@
             a. Animation
             b. Lazy loading (more info)
         2. GET / POST DATA w/ AJAX
-           a. Get and send data to or from server
+            a. Get and send data to or from server
 ## Backend:
  ### NodeJS - API
      1. Handles request from users
