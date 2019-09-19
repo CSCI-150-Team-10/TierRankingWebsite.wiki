@@ -10,7 +10,7 @@
     MongoDB - Ricardo and Jose
  ### Tester:
     Quality Control - Jose
-## Breakdown
+## Assignment Breakdown
  ### Frontend Content:
      HTML -  skeleton structure for the website
      CSS - beautify the skeleton structure
@@ -19,7 +19,7 @@
          3. Dashboard Page
          4. Setting Page
 
- ### JAVASCRIPT / JQUERY / AJAX - functionality of a website 
+ ### JAVASCRIPT / JQUERY / AJAX - Functionality of website 
         1. Manipulate HTML elements/nodes
             a. Animation
             b. Lazy loading (more info)
@@ -34,7 +34,7 @@
           a. Scrape data from websites
      3. Hashing user password to store in database
 
- ### MongoDB - database
+ ### MongoDB - Database
      1. Handles CRUD (Create, Read, Update, Delete)
      2. Databases
           a. Users table
@@ -42,8 +42,8 @@
           c. Junk Data table
 
 ## Features
-    1.User Accounts
-    2.Share with friends
-    3.Categories
-    4.Users Create Lists
-    5.Voting Features
+     1.User Accounts
+     2.Share with friends
+     3.Categories
+     4.Users Create Lists
+     5.Voting Features
