@@ -13,4 +13,4 @@
 * [Like/Dislike](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Voting-(like-dislike))
 
 ## Prototype *In Dev.*
-* [Prototype](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/ProtoType-*In-Development*)
+* [WireFrame](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/ProtoType-*In-Development*)
