@@ -12,5 +12,5 @@
 * [Share With Friends](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Share-with-friends)
 * [Like/Dislike](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Voting-(like-dislike))
 
-## Prototype *In Dev.*
+## WireFrame *In Dev.*
 * [WireFrame](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/ProtoType-*In-Development*)
