@@ -3,4 +3,6 @@
 
 * Again for this we will create tables that will have different tags to specify what category the table will be meant for for which the category will hold scripts from the users.
 
+* Further down the line we hope to be able to sort categories based on how many visits each one gets or other options so that the user can choose from new, top chart, ..etc.
+
 * Some research for implementation 
