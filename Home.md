@@ -12,7 +12,7 @@
  ### JAVASCRIPT / JQUERY / AJAX - Functionality of website 
         1. Manipulate HTML elements/nodes
             a. Animation
-            b. Lazy loading (more info)
+            b. Lazy loading
         2. GET / POST DATA w/ AJAX
             a. Get and send data to or from server
 ## Backend:
