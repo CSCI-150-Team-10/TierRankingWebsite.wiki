@@ -1,6 +1,6 @@
 # Welcome to the TierRankingWebsite wiki!
 *The goal of the website is to provide a user based ranking on various products.*
-## Assignment Breakdown
+## Breakdown
  ### Frontend Content:
      HTML -  skeleton structure for the website
      CSS  -  beautify the skeleton structure
