@@ -1,15 +1,5 @@
 # Welcome to the TierRankingWebsite wiki!
 *The goal of the website is to provide a user based ranking on various products.*
-## Role Assignment:
- ### Frontend:
-    HTML -  James
-    CSS  -  James
-    JAVASCRIPT / JQUERY / AJAX - Adrian 
- ### Backend:
-    NodeJS - Ricardo
-    MongoDB - Ricardo and Jose
- ### Tester:
-    Quality Control - Jose
 ## Assignment Breakdown
  ### Frontend Content:
      HTML -  skeleton structure for the website
