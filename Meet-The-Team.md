@@ -1,1 +1,9 @@
-_page will be updated later_
+ ### Frontend:
+    HTML -  James
+    CSS  -  James
+    JAVASCRIPT / JQUERY / AJAX - Adrian 
+ ### Backend:
+    NodeJS - Ricardo
+    MongoDB - Ricardo and Jose
+ ### Quality Control:
+    Tester - Jose
