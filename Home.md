@@ -3,7 +3,7 @@
 ## Assignment Breakdown
  ### Frontend Content:
      HTML -  skeleton structure for the website
-     CSS - beautify the skeleton structure
+     CSS  -  beautify the skeleton structure
          1. Login Page
          2. Sign Up Page
          3. Dashboard Page
