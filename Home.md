@@ -37,3 +37,4 @@
      3.Categories
      4.Users Create Lists
      5.Voting Features
+     6.URL to buy products
