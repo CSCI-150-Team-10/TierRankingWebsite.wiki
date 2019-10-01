@@ -1,4 +1,4 @@
-##Dark_Mode
+## Dark_Mode
 * In this feature we plan on having a setting for the user that will be accesible in the settings page or in the top of the header for most pages. When the user hits on the icon or changes the setting the page will change into a dark mode version of the light mode version(initial page load). 
 ## How we plan on doing this
 *So we plan on doing this by creating css variables in the style file and having the variables in the html file for colors, and we will put these variables in the html css part, then we will use java script that for an onclick() for the icon the colors will transition over into dark mode. 
