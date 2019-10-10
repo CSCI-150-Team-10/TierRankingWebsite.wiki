@@ -28,8 +28,9 @@
      1. Handles CRUD (Create, Read, Update, Delete)
      2. Databases
           a. Users table
-          b. User Profiles table
-          c. Junk Data table
+          b. User Profiles Table
+          c. Junk Data Table
+          d. Item Data Table
 
 ## Features
      1.User Accounts
