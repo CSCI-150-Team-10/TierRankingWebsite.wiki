@@ -1,3 +1,9 @@
+
+ ### Student to Github Name:
+    Adrian   -   avromero
+    James Hernandez   -   James-Hernandez
+    Jose     -   JoseD-x 
+    Ricardo Martinez -   RicardoMartinezRamos
  ### Frontend:
     HTML -  James
     CSS  -  James
