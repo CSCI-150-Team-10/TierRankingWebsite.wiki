@@ -2,7 +2,7 @@
  ### Student to Github Name:
     Adrian Valles Romero -   avromero
     James Hernandez   -   James-Hernandez
-    Jose     -   JoseD-x 
+    Jose Delgado    -   JoseD-x 
     Ricardo Martinez -   RicardoMartinezRamos
  ### Frontend:
     HTML -  James
