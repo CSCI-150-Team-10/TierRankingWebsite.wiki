@@ -1,6 +1,6 @@
 
  ### Student to Github Name:
-    Adrian   -   avromero
+    Adrian Valles Romero -   avromero
     James Hernandez   -   James-Hernandez
     Jose     -   JoseD-x 
     Ricardo Martinez -   RicardoMartinezRamos
