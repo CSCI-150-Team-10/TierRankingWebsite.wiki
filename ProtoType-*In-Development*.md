@@ -5,4 +5,4 @@
 
 
 ## A better visual.
-![visual of wireFrame](https://github.com/CSCI-150-Team-10/TierRankingWebsite/blob/master/images/TierRank1.0WF.PNG)
+![visual of wireFrame](https://github.com/CSCI-150-Team-10/TierRankingWebsite/blob/master/images/wireframeTR.PNG)
