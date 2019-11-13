@@ -64,14 +64,14 @@
      Rat: Need list to share.
      Dep: FR2
 
-ID: FR5
-Title: URL of products.
-Desc: URL used to link product if user want to buy them.
-Rat: Need list and Products to have URL.
-Dep: FR2
+     ID: FR5
+     Title: URL of products.
+     Desc: URL used to link product if user want to buy them.
+     Rat: Need list and Products to have URL.
+     Dep: FR2
 
-ID: FR6
-Title: Categories.
-Desc: Categories of products full of lists.
-Rat: Have Lists by Product type.
-Dep: None 
+     ID: FR6
+     Title: Categories.
+     Desc: Categories of products full of lists.
+     Rat: Have Lists by Product type.
+     Dep: None 
