@@ -40,29 +40,29 @@
      5.Voting Features
      6.URL to buy products
 ## Functional Requirements
-ID: FR1
-Title: User Accounts
-Desc: User will creat account.
-Rat: Users will need account to have access to feature.
-Dep: None
+     ID: FR1
+     Title: User Accounts
+     Desc: User will creat account.
+     Rat: Users will need account to have access to feature.
+     Dep: None
 
-ID: FR2
-Title: Create List.
-Desc: Users will create list.
-Rat: To have more content.
-Dep: FR1, FR6
+     ID: FR2
+     Title: Create List.
+     Desc: Users will create list.
+     Rat: To have more content.
+     Dep: FR1, FR6
 
-ID: FR3
-Title: Voting
-Desc: User will vote on products to rank them.
-Rat: Save and verify user
-Dep:FR1
+     ID: FR3
+     Title: Voting
+     Desc: User will vote on products to rank them.
+     Rat: Save and verify user
+     Dep:FR1
 
-ID: FR4
-Title: Share with friends.
-Desc: Share list with friends.
-Rat: Need list to share.
-Dep: FR2
+     ID: FR4
+     Title: Share with friends.
+     Desc: Share list with friends.
+     Rat: Need list to share.
+     Dep: FR2
 
 ID: FR5
 Title: URL of products.
