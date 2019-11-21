@@ -9,29 +9,25 @@
          3. Dashboard Page
          4. Setting Page
 
- ### JAVASCRIPT / JQUERY / AJAX - Functionality of website 
+ ### JAVASCRIPT Functionality of website 
         1. Manipulate HTML elements/nodes
             a. Animation
             b. Lazy loading
         2. GET / POST DATA w/ AJAX
             a. Get and send data to or from server
 ## Backend:
- ### NodeJS - API
+ ### NodeJS
      1. Handles request from users
           a. Read and sends data from and to database
           b. Route endpoint page base on user request
      2. Crawler - NPM package
           a. Scrape data from websites
-     3. Hashing user password to store in database
-
  ### MongoDB - Database
      1. Handles CRUD (Create, Read, Update, Delete)
      2. Databases
-          a. Users table
-          b. User Profiles Table
-          c. Junk Data Table
-          d. Item Data Table
-
+          a. Users Table
+          b. Item Table
+          c. List Table
 ## Features
      1.User Accounts
      2.Share with friends
