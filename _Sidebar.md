@@ -17,3 +17,4 @@
 * [WireFrame](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/ProtoType-*In-Development*)
 * [Use Case](https://xd.adobe.com/spec/10c7e0a2-3724-4bb8-6cd1-e14b54acbcbc-66f6/)
 * [Class Diagram](https://raw.githubusercontent.com/CSCI-150-Team-10/TierRankingWebsite/master/images/Class%20Diagram.png)
+* [Class Diagram](https://github.com/CSCI-150-Team-10/TierRankingWebsite/blob/master/images/Class%20Diagram.png)
