@@ -5,7 +5,15 @@
 ## Meet the team
 * [Meet the team](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Meet-The-Team)
 
-## Features
+## Initial Features
+* [User Accounts](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/User-Accounts)
+* [Dark_Mode](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Dark_Mode)
+* [User Lists](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/User-Lists)
+* [Categories](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Categories)
+* [Share With Friends](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Share-with-friends)
+* [Like/Dislike](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Voting-(like-dislike))
+
+## Revised Features
 * [User Accounts](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/User-Accounts)
 * [Dark_Mode](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Dark_Mode)
 * [User Lists](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/User-Lists)
