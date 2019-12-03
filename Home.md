@@ -13,8 +13,6 @@
         1. Manipulate HTML elements/nodes
             a. Animation
             b. Lazy loading
-        2. GET / POST DATA w/ AJAX
-            a. Get and send data to or from server
 ## Backend:
  ### NodeJS
      1. Handles request from users
@@ -28,13 +26,19 @@
           a. Users Table
           b. Item Table
           c. List Table
-## Features
+## Initial Features
      1.User Accounts
      2.Share with friends
      3.Categories
      4.Users Create Lists
      5.Voting Features
      6.URL to buy products
+## Revise Features
+     1.User Accounts
+     2.Users Create Lists
+     3.Voting Features
+     4.URL to buy products
+     5.Dark Mode
 ## Functional Requirements
      ID: FR1
      Title: User Accounts
