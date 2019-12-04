@@ -18,6 +18,7 @@
 * [Dark_Mode](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Dark_Mode)
 * [User Lists](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/User-Lists)
 * [Categories](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Categories)
+* [Client side and server side Validation]()
 * [Share With Friends](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Share-with-friends)
 * [Like/Dislike](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Voting-(like-dislike))
 
