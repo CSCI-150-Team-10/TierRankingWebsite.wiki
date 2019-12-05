@@ -22,6 +22,7 @@
 * [Share With Friends](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Share-with-friends)
 * [Like/Dislike](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Voting-(like-dislike))
 * [Adding Posts](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Posts)
+* [adding user experience](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/adding-user-experience)
 
 ## WireFrame, Use Case *In Dev.*
 * [WireFrame](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/ProtoType-*In-Development*)
