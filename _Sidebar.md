@@ -21,6 +21,7 @@
 * [Client side and server side Validation](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Client-and-Server-side-Validation)
 * [Share With Friends](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Share-with-friends)
 * [Like/Dislike](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Voting-(like-dislike))
+* [Adding Posts](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Posts)
 
 ## WireFrame, Use Case *In Dev.*
 * [WireFrame](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/ProtoType-*In-Development*)
