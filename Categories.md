@@ -6,3 +6,6 @@
 * Further down the line we hope to be able to sort categories based on how many visits each one gets or other options so that the user can choose from new, hot, popular, etc.
 
 * Some research for implementation 
+
+## as of now
+* as of now we have the ability of add categories through the back end but have not brought it forward to the front end
