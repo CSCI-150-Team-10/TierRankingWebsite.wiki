@@ -7,9 +7,9 @@
  ### Frontend:
     HTML -  James
     CSS  -  James
-    JAVASCRIPT / JQUERY / AJAX - Adrian Valles Romero
+    JAVASCRIPT / JQUERY / AJAX - Adrian Valles Romero & James Hernandez
  ### Backend:
-    NodeJS - Ricardo
-    MongoDB - Ricardo and Jose
+    NodeJS - Ricardo & James Hernandez
+    MongoDB - Ricardo and Jose & James Hernandez
  ### Quality Control:
-    Tester - Jose
+    Tester - Jose & James Hernandez
