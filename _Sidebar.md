@@ -24,7 +24,8 @@
 * [Adding Posts](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/Posts)
 * [adding user experience](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/adding-user-experience)
 
-## WireFrame, Use Case *In Dev.*
+## WireFrame, Use Case, Class Diagram, Sequence Diagram
 * [WireFrame](https://github.com/CSCI-150-Team-10/TierRankingWebsite/wiki/ProtoType-*In-Development*)
 * [Use Case](https://xd.adobe.com/spec/10c7e0a2-3724-4bb8-6cd1-e14b54acbcbc-66f6/)
 * [Class Diagram](https://github.com/CSCI-150-Team-10/TierRankingWebsite/blob/master/images/Class%20Diagram.png)
+* [Sequence Diagram]()
